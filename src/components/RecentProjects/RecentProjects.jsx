@@ -19,7 +19,7 @@ function RecentProjects() {
                             <div
                                 className={`RecentProjects-swatch `}
                             >
-                                <img alt='Image' />
+                                <img alt='Service' />
                             </div>
                             <div className="RecentProjects-text">
                                 <h3 className="RecentProjects-name">Gold-Line Feature Wall</h3>
@@ -33,7 +33,7 @@ function RecentProjects() {
                             <div
                                 className={`RecentProjects-swatch `}
                             >
-                                <img alt='Image'/>
+                                <img alt='Service'/>
                             </div>
                             <div className="RecentProjects-text">
                                 <h3 className="RecentProjects-name">Gold-Line Feature Wall</h3>
@@ -47,7 +47,7 @@ function RecentProjects() {
                             <div
                                 className={`RecentProjects-swatch `}
                             >
-                                <img alt='Image'/>
+                                <img alt='Service'/>
                             </div>
                             <div className="RecentProjects-text">
                                 <h3 className="RecentProjects-name">Gold-Line Feature Wall</h3>

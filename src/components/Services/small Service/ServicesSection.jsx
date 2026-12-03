@@ -89,7 +89,7 @@ export default function ServicesSection() {
               <div
                 className={`services-swatch `}
               >
-                <img alt="image" src={service.image1} />
+                <img alt="Service" src={service.image1} />
               </div>
               <div className="services-text">
                 <h3 className="services-name">{service.name}</h3>
