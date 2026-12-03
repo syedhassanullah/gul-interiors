@@ -7,7 +7,7 @@ import { Slant as Hamburger } from 'hamburger-react'
 // import logo from '../../assets/images/GULLOGO WHOTE.png'
 // import logo from '../../assets/images/Gul Interiors New logo2 (1).png'
 import logo from '../../assets/images/gul-logo-new-512.png'
-import { IoCallOutline } from "react-icons/io5";
+// import { IoCallOutline } from "react-icons/io5";
 
 
 
@@ -55,16 +55,16 @@ const Nav = () => {
     //         window.location.hash = id; // 👈 URL me #id add ho jayega
     //     }
     // };
-    const scrollToSection = (id) => {
-        const section = document.getElementById(id);
-        if (section) {
-            section.scrollIntoView({ behavior: "smooth" });
+    // const scrollToSection = (id) => {
+    //     const section = document.getElementById(id);
+    //     if (section) {
+    //         section.scrollIntoView({ behavior: "smooth" });
 
-            // 👇 URL me #id add kar do
-            window.location.hash = id;
-        }
+    //         // 👇 URL me #id add kar do
+    //         window.location.hash = id;
+    //     }
 
-    };
+    // };
     // const [servicesOpen, setServicesOpen] = useState(false);
 
 

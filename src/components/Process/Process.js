@@ -1,17 +1,17 @@
 import React from 'react'
 import './Process.css'
-import { number } from 'framer-motion';
+// import { number } from 'framer-motion';
 
-const SERVICES = [
-  {
-    number: "01",
-    title: "Free consultation",
-    description: "Tell us about your space. We arrange a site visit and take accurate measurements.",
-  },
+// const SERVICES = [
+//   {
+//     number: "01",
+//     title: "Free consultation",
+//     description: "Tell us about your space. We arrange a site visit and take accurate measurements.",
+//   },
 
 
 
-];
+// ];
 function Process() {
   return (
     <>

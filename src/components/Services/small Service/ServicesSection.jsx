@@ -1,10 +1,10 @@
 import "./ServicesSection.css";
-import imgservice from '../../../assets/images/about7.webp';
+// import imgservice from '../../../assets/images/about7.webp';
 import { IoArrowForward } from "react-icons/io5";
 import img1 from '../../../assets/images/SERVICES/images1.jpeg'
 import img2 from '../../../assets/images/SERVICES/Luxury-wood-wall-paneling-1024x683.webp'
 import img3 from '../../../assets/images/SERVICES/369638701140861311456.jpeg'
-import img4 from '../../../assets/images/SERVICES/image.jpeg'
+// import img4 from '../../../assets/images/SERVICES/image.jpeg'
 import img5 from '../../../assets/images/SERVICES/images (2).jpeg'
 import img6 from '../../../assets/images/SERVICES/STRIEF-1-of-1-scaled-1.webp'
 import img7 from '../../../assets/images/SERVICES/Blackout_zebra-livingroom.webp'
@@ -89,7 +89,7 @@ export default function ServicesSection() {
               <div
                 className={`services-swatch `}
               >
-                <img src={service.image} />
+                <img alt="image" src={service.image1} />
               </div>
               <div className="services-text">
                 <h3 className="services-name">{service.name}</h3>

@@ -1,14 +1,14 @@
 import './About.css'
-import aboutImage from '../../assets/images/about.webp'
-import aboutImage1 from '../../assets/images/about1.webp'
-import aboutImage2 from '../../assets/images/about2.webp'
-import aboutImage3 from '../../assets/images/about3.webp'
-import aboutImage4 from '../../assets/images/about4.webp'
-import aboutImage5 from '../../assets/images/about5.webp'
-import aboutImage6 from '../../assets/images/about6.webp'
-import aboutImage7 from '../../assets/images/about7.webp'
-import { useState, useEffect } from 'react'
-import { AnimatePresence, motion } from 'framer-motion'
+// import aboutImage from '../../assets/images/about.webp'
+// import aboutImage1 from '../../assets/images/about1.webp'
+// import aboutImage2 from '../../assets/images/about2.webp'
+// import aboutImage3 from '../../assets/images/about3.webp'
+// import aboutImage4 from '../../assets/images/about4.webp'
+// import aboutImage5 from '../../assets/images/about5.webp'
+// import aboutImage6 from '../../assets/images/about6.webp'
+// import aboutImage7 from '../../assets/images/about7.webp'
+// import { useState, useEffect } from 'react'
+// import { AnimatePresence, motion } from 'framer-motion'
 import { IoArrowForward } from 'react-icons/io5'
 
 import { FiCheckCircle } from "react-icons/fi";
@@ -22,28 +22,28 @@ const aboutPoints = [
 
 const About = () => {
 
-    const aboutimages = [
-        { image: aboutImage },
-        { image: aboutImage1 },
-        { image: aboutImage2 },
-        { image: aboutImage3 },
-        { image: aboutImage4 },
-        { image: aboutImage5 },
-        { image: aboutImage6 },
-        { image: aboutImage7 }
-    ]
+    // const aboutimages = [
+    //     { image: aboutImage },
+    //     { image: aboutImage1 },
+    //     { image: aboutImage2 },
+    //     { image: aboutImage3 },
+    //     { image: aboutImage4 },
+    //     { image: aboutImage5 },
+    //     { image: aboutImage6 },
+    //     { image: aboutImage7 }
+    // ]
 
 
-    const [currentIndex, setCurrentIndex] = useState(0);
+    // const [currentIndex, setCurrentIndex] = useState(0);
 
-    useEffect(() => {
-        const interval = setInterval(() => {
-            setCurrentIndex(prevIndex => (prevIndex + 1) % aboutimages.length)
-        }, 4000);
-        return () => clearInterval(interval)
-    }, [aboutimages.length]);
+    // useEffect(() => {
+    //     const interval = setInterval(() => {
+    //         setCurrentIndex(prevIndex => (prevIndex + 1) % aboutimages.length)
+    //     }, 4000);
+    //     return () => clearInterval(interval)
+    // }, [aboutimages.length]);
 
-    const { image: currentImage } = aboutimages[currentIndex];
+    // const { image: currentImage } = aboutimages[currentIndex];
 
 
     return (
