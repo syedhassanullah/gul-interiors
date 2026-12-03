@@ -13,25 +13,33 @@ import Process from '../../components/Process/Process'
 // https://homeinteriordesigner.pk/flooring-karachi
 // https://grandinteriors.com.pk/
 import ServicesSection from '../../components/Services/small Service/ServicesSection'
+import TrustStrip from '../../components/Trust-Strip/TrustStrip'
+import RecentProjects from '../../components/RecentProjects/RecentProjects'
+import CounterSection from '../../components/CounterSection/CounterSection'
+import ClientStories from '../../components/ClientStories/ClientStories'
 
 // import Services from '../../components/Services/Services'
 
 
 
 const Home = () => {
-    return(
+    return (
         <>
-        <Hero/>
-        <Element name="about">
-            <ServicesSection/>
-        <About  />
-        </Element>
-        <Process/>
-        <ServiceUpdate/>
-        <Gellary/>
-        {/* <Services/> */}
-        <Contact/>
-        <Footer/>
+            <Hero />
+            <TrustStrip />
+            {/* <Element name="about"> */}
+            <ServicesSection />
+            <About />
+            {/* </Element> */}
+            <Process />
+            <RecentProjects/>
+            <CounterSection/>
+            <ClientStories/>
+            <ServiceUpdate />
+            <Gellary />
+            {/* <Services/> */}
+            <Contact />
+            {/* <Footer/> */}
         </>
     )
 }

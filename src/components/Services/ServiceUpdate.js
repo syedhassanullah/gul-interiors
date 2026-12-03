@@ -29,7 +29,7 @@ function ServiceUpdate() {
 
 
     return (
-        <div className='service'>
+        <div className=' service'>
 
             <div className='row p-0 m-0'>
 

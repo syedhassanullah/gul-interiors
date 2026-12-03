@@ -1,5 +1,5 @@
 .Contact{
-    background-color: rgba(199, 212, 223, 0.661);
+    background-color: var(--plaster);
     position: relative;
     /* box-shadow: rgba(0, 0, 0, 0.578) 0px 0px 20px 0px; */
 }

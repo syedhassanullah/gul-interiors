@@ -1,5 +1,5 @@
 .ser-lft-sid {
-    background: var(--dark-background);
+    background: var(--primary-background);
     height: 100%;
     color: aliceblue;
     text-align: center;
@@ -76,7 +76,7 @@
 }
 
 .service-card:hover{
-    background: var(--dark-background);
+    background: var(--primary-background);
     color: aliceblue;
 }
  */

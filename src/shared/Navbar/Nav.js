@@ -1,12 +1,13 @@
 import { useState, useEffect } from "react"
-// import { Link } from "react-router-dom"
-import { Link } from "react-scroll";
+import { NavLink } from "react-router-dom";
+// import { Link } from "react-scroll";
 import './Nav.css'
 import SideNav from "./SideNav";
 import { Slant as Hamburger } from 'hamburger-react'
 // import logo from '../../assets/images/GULLOGO WHOTE.png'
-import logo from '../../assets/images/logo new 4.png'
-
+// import logo from '../../assets/images/Gul Interiors New logo2 (1).png'
+import logo from '../../assets/images/gul-logo-new-512.png'
+import { IoCallOutline } from "react-icons/io5";
 
 
 
@@ -72,25 +73,39 @@ const Nav = () => {
         <>
             <nav className={navClass}>
                 <div className="upper-nav">
-                    
+
                 </div>
                 <div className="nav-container container">
-                    <div className="nav-title"><img src={logo} alt="logo" /></div>
+                    <div className="nav-title">
+
+                        <div className="title-img"><img src={logo} alt="logo" /></div>
+                        <div className="title-text">Gul Interiors</div>
+                    </div>
                     <div className="nav-item">
                         <ul>
                             <li className="Nav-Link">
-                                <Link>Home</Link>
+                                <NavLink to="/">Home</NavLink>
                             </li>
                             <li className="Nav-Link">
-                                <Link onClick={() => scrollToSection("about")} smooth={true} duration={500} offset={-50} >About Us</Link>
+                                {/* <Link onClick={() => scrollToSection("about")} smooth={true} duration={500} offset={-50} >About Us</Link> */}
+                                <NavLink to="/about" >About Us</NavLink>
                                 {/* <button >About</button> */}
 
                             </li>
+
+                            <li className="Nav-Link">
+                                <NavLink to="/services">Services</NavLink>
+                            </li>
+
+
+
+
                             {/* <li className="Nav-Link">
                                 <Link>Services</Link>
                             </li> */}
-                            <li className="Nav-Link dropdown">
-                                <Link className="dropdown-title">Services</Link>
+                            {/* <li className="Nav-Link dropdown"> */}
+
+                                {/* <Link className="dropdown-title">Services </Link>
 
                                 <div className="services-dropdown">
                                     <div className="dropdown-column">
@@ -113,18 +128,18 @@ const Nav = () => {
                                         <button >Social Media</button>
                                         <button >Paid Ads</button>
                                     </div>
-                                </div>
-                            </li>
+                                </div> */}
+                            {/* </li> */}
 
 
 
 
 
                             <li className="Nav-Link">
-                                <Link>Projects</Link>
+                                <NavLink to="/product">Projects</NavLink>
                             </li>
                             <li className="Nav-Link">
-                                <Link to={'/'}>Contact</Link>
+                                <NavLink to={'/contact'}>Contact</NavLink>
                             </li>
                         </ul>
 
@@ -137,10 +152,20 @@ const Nav = () => {
 
 
                     </div>
-                    <div>
-                         0318-1088606
-                         <br/>
-                         0309-0660970
+
+                    <div className="nav-contact">
+                        {/* <div className="icon contact-icon">
+                            <IoCallOutline />
+                        </div>
+                        <div className="contact-num">
+                            0318-1088606
+                            <br />
+                            0309-0660970
+                        </div> */}
+                        <div className="nav-button">
+                            Free Quote
+                        </div>
+
                     </div>
                     <div className="humburger">
                         <Hamburger

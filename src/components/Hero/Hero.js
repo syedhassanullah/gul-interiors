@@ -85,6 +85,7 @@ const Hero = () => {
 
             <div className='container'>
                 <div className=' content'>
+                    <h6>Interior design & finishing · Karachi</h6>
                     <h1 className='heading'>Transform Your House Into a Luxury Home</h1>
                     <p className='subheading'>
                         {/* Wallpaper, Wall Panels & False Ceiling — Complete Interior Solutions Under One Roof */}

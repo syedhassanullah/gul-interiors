@@ -14,7 +14,7 @@ function Services() {
     }
 
     return (
-        <div className='service'>
+        <div className=' half-bg service'>
 
             <div className='row p-0 m-0'>
                 <div className='col-md-4 p-0'>
@@ -32,7 +32,7 @@ function Services() {
 
                     <div className='container section-padding'>
                         <div className='row'>
-                            <div className='col-md-6 col-sm-12 service-heading heading' > 
+                            <div className='col-md-6 col-sm-12 service-RecentProjects RecentProjects' > 
                                 <h1 className=''>Our Services</h1>
                             </div>
                         </div>
